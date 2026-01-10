@@ -191,10 +191,3 @@ This setup is intended for **internal use, labs, and learning purposes**. Please
 ✔ Suitable for production with proper sizing and security hardening
 
 Happy Monitoring 🚀
-
-✔ Tested with Docker & Docker Compose
-✔ Suitable for production with proper sizing and security hardening
-
----
-
-Happy Monitorin
